@@ -1,40 +1,91 @@
-# 👋 Olá! Eu sou Kassio
+# 👨‍💻 Kassio Oliveira
 
-💻 Estudante e interessado em programação e tecnologia.
+```javascript
+const kassio = {
+    nome: "Kassio Oliveira",
+    idade: 16,
+    estudante: true,
+    interesses: [
+        "Programação",
+        "Tecnologia",
+        "Desenvolvimento Web",
+        "Projetos"
+    ],
+    aprendendo: [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Python"
+    ]
+};
+```
 
-Atualmente estou aprendendo e desenvolvendo meus conhecimentos na área de desenvolvimento de software, buscando colocar em prática o que aprendo por meio de projetos.
+## 🧠 Sobre mim
 
-## 🚀 Sobre mim
+```python
+class Kassio:
+    def __init__(self):
+        self.status = "Estudando programação"
+        self.foco = "Desenvolvimento"
+        self.objetivo = "Evoluir cada vez mais"
 
-* 🎓 Estudante do Ensino Médio
-* 💻 Interesse em programação e desenvolvimento de aplicações
-* 📚 Sempre buscando aprender novas tecnologias
-* 🛠️ Gosto de criar projetos e testar novas ideias
+    def aprender(self):
+        return "Estudar → Praticar → Errar → Corrigir → Evoluir"
+```
 
-## 💻 Tecnologias
+## ⚡ Tecnologias
 
-<div>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github" />
-</div>
-
-## 📂 Projetos
-
-### 🚀 Projetos acadêmicos
-
-Projetos desenvolvidos durante meus estudos para praticar programação, desenvolvimento web e outras áreas relacionadas à tecnologia.
-
-### 💡 Projetos pessoais
-
-Ideias e aplicações desenvolvidas para aprender novas ferramentas e transformar conhecimentos em projetos práticos.
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
+</p>
 
 ## 📊 GitHub
 
-Estou utilizando o GitHub para armazenar meus projetos, acompanhar minha evolução e aprender cada vez mais sobre desenvolvimento.
+<p align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=kassio910&show_icons=true&theme=tokyonight&hide_border=true"/> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kassio910&layout=compact&theme=tokyonight&hide_border=true"/> </p>
 
-## 🎯 Objetivo
+## 🚀 Atualmente
 
-Continuar evoluindo na programação, desenvolver projetos cada vez melhores e adquirir experiência na área de tecnologia.
+```text
+[████████████████░░░░] 80% Aprendendo
+[██████████████░░░░░░] 70% Desenvolvendo
+[██████████████████░░] 90% Criando projetos
+[████████████████████] 100% Tentando coisas novas
+```
+
+## 💻 Projetos
+
+```text
+📁 projetos/
+│
+├── 🌐 desenvolvimento-web
+├── 📱 aplicações
+├── 🎓 trabalhos-escolares
+└── 💡 projetos-pessoais
+```
+
+## 🎯 Minha evolução
+
+```diff
++ Aprendendo novas tecnologias
++ Criando projetos
++ Praticando programação
++ Conhecendo Git e GitHub
+- Parando de aprender
+```
+
+## 📫 Contato
+
+<p> <a href="https://github.com/"> <img src="kassio910https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+</p>
 
 ---
 
-⭐ Obrigado por visitar meu perfil!
+```console
+> iniciando projeto...
+> carregando habilidades...
+> compilando ideias...
+> pronto! 🚀
+```
+
+⭐ Se você chegou até aqui, obrigado por visitar meu perfil!
