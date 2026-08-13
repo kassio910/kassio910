@@ -73,12 +73,6 @@ class Kassio:
 - Parando de aprender
 ```
 
-## 📫 Contato
-
-<p> <a href="https://github.com/"> <img src="kassio910https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
-
 ---
 
 ```console
